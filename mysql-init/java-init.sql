@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS orders (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    order_code VARCHAR(50) NOT NULL,
+    total_amount DECIMAL(12,2) NOT NULL
+);
+
+INSERT IGNORE INTO orders (id, order_code, total_amount) VALUES
+(1, 'ORD-2026-001', 1500000.00),
+(2, 'ORD-2026-002', 3200000.00);
